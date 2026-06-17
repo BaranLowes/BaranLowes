@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Berkan Oto Kurtarma",
+    "description": "Berkan Oto Kurtarma firması için modern ve mobil uyumlu kurumsal web sitesi. Hızlı iletişim butonları, hizmet alanları ve müşteri yorumlarıyla dönüşüm odaklı tasarım.",
+    "image": "assets/images/project-berkan.png",
+    "technologies": ["HTML", "CSS", "JavaScript", "Responsive"],
+    "liveUrl": "https://berkan-oto-kurtarma.vercel.app/",
+    "githubUrl": null,
+    "category": "web"
+  },
+  {
+    "id": 2,
+    "title": "Fiyat Hesaplama Aracı",
+    "description": "İşletmelere özel dinamik fiyat hesaplama aracı. Kullanıcıların hizmet seçeneklerini belirleyerek anlık fiyat hesaplaması yapmasını sağlayan interaktif web uygulaması.",
+    "image": "assets/images/project-calculator.png",
+    "technologies": ["JavaScript", "CSS3", "API"],
+    "liveUrl": "https://fiyat-hesaplama-arac.vercel.app/",
+    "githubUrl": "https://github.com/BaranLowes/fiyat-hesaplama-arac-",
+    "category": "tools"
+  },
+  {
+    "id": 3,
+    "title": "Python Otomasyon Scriptleri",
+    "description": "Web scraping, veri analizi ve raporlama süreçlerini otomatikleştiren Python script koleksiyonu. Selenium ve BeautifulSoup tabanlı çözümler.",
+    "image": "assets/images/project-python.png",
+    "technologies": ["Python", "Selenium", "BeautifulSoup"],
+    "liveUrl": null,
+    "githubUrl": "#",
+    "category": "automation"
+  },
+  {
+    "id": 4,
+    "title": "E-Ticaret Landing Page",
+    "description": "Yerel bir butik mağaza için tasarlanmış dönüşüm odaklı e-ticaret landing sayfası. Ürün vitrini, müşteri yorumları ve hızlı sipariş formu.",
+    "image": "assets/images/project-ecommerce.png",
+    "technologies": ["HTML", "CSS", "JavaScript", "SEO"],
+    "liveUrl": "https://lowes-shop.vercel.app/",
+    "githubUrl": "https://github.com/BaranLowes/lowes-shop",
+    "category": "web"
+  },
+  {
+    "id": 5,
+    "title": "cPanel Sunucu Yönetim Paneli",
+    "description": "Birden fazla web sitesinin sunucu kaynaklarını, SSL sertifikalarını ve DNS ayarlarını merkezi bir panelden yönetmek için oluşturulan dashboard.",
+    "image": "assets/images/project-cpanel.png",
+    "technologies": ["cPanel", "DNS", "SSL", "Linux"],
+    "liveUrl": null,
+    "githubUrl": null,
+    "category": "tools"
+  },
+  {
+    "id": 6,
+    "title": "Restoran Sipariş Sistemi",
+    "description": "Yerel bir restoran için online sipariş ve menü yönetim sistemi. Gerçek zamanlı sepet, ödeme entegrasyonu ve admin paneli.",
+    "image": "assets/images/project-restaurant.png",
+    "technologies": ["JavaScript", "Node.js", "CSS3"],
+    "liveUrl": "https://lowes-cook.vercel.app/",
+    "githubUrl": "https://github.com/BaranLowes/lowes-cook",
+    "category": "web"
+  }
+]

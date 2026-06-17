@@ -1,0 +1,11 @@
+# robots.txt — baranlowes.com
+# Arama motorlarının siteyi taramasına izin ver
+
+User-agent: *
+Allow: /
+
+# Sitemap konumu
+Sitemap: https://baranlowes.com/sitemap.xml
+
+# Gereksiz dizinleri engelle
+Disallow: /data/
